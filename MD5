@@ -1,6 +1,6 @@
-bd1655feceb90f34542e884e4acb0c5b *DESCRIPTION
+e837ac4a2181ba385f0841efb462f4d6 *DESCRIPTION
 1929b46948391152ba43160ec3418c9c *NAMESPACE
-56251b84553316ab20d2b7e592950388 *NEWS.md
+b56b9a817423a5234a25ba4c3382fdb6 *NEWS.md
 06bdf3d4b3de9de533a40ba5866cfc7b *R/0_datasets.R
 ee557d22e2c2dd783cf68eee5e692fae *R/1_the_BCS_distributions.R
 df1b6ea9ef0088ed7e7e92401a196ec8 *R/2_the_ZABCS_distributions.R
@@ -27,4 +27,4 @@ ab25f0068c76873be095d0ebfc8a665d *man/renewables2015.Rd
 3958fa2797b8594a417b345db550275e *man/residuals.Rd
 42cfaf8d6ade1c2e5ea6d515c9d5f1d4 *man/summary.BCSreg.Rd
 c55b64aadaf62e3b2b940f36c428ce2d *tests/testthat.R
-6e9bd50e23aab83e7db26d8cefee7592 *tests/testthat/test-bcno.R
+81f26b71a957fb38057cb634d05038d1 *tests/testthat/test-bcno.R

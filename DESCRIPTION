@@ -1,7 +1,7 @@
 Package: BCSreg
 Type: Package
 Title: Box-Cox Symmetric Regression for Non-Negative Data
-Version: 1.1.0
+Version: 1.1.1
 Authors@R: c(
   person("Felipe", "Queiroz",
           email = "ffelipeq@outlook.com", 
@@ -29,10 +29,10 @@ Suggests: testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Depends: R (>= 3.5)
 NeedsCompilation: no
-Packaged: 2026-01-08 15:11:01 UTC; rodri
+Packaged: 2026-02-09 15:33:23 UTC; rodri
 Author: Felipe Queiroz [aut] (ORCID: <https://orcid.org/0000-0001-8368-0707>),
   Rodrigo Medeiros [aut, cre, cph] (ORCID:
     <https://orcid.org/0000-0001-8101-3038>)
 Maintainer: Rodrigo Medeiros <rodrigo.matheus@ufrn.br>
 Repository: CRAN
-Date/Publication: 2026-01-12 18:50:35 UTC
+Date/Publication: 2026-02-09 16:00:02 UTC
